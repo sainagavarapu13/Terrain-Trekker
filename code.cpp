@@ -134,3 +134,14 @@ int main()
 
     return 0;
 }
+
+
+//Exampe path 
+/* 
+5 5
+S . # . .
+. . # . M
+# . . . .
+. M M M .
+. . . G .
+*/
