@@ -1,9 +1,7 @@
 #include <iostream>
 #include <vector>
 using namespace std;
-
 int n, m;
-
 vector<vector<char>> grid;
 vector<vector<bool>> visited;
 vector<pair<int,int>> path;
